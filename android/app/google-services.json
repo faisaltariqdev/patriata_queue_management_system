@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "401061835058",
+    "project_id": "patriatatokenukapp",
+    "storage_bucket": "patriatatokenukapp.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:401061835058:android:d5fe1014c6e7efbdf3672b",
+        "android_client_info": {
+          "package_name": "com.patriata.patriata"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0-4TrXhuJirjTjQqkbbjIyBzBdEYBxck"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

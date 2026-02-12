@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Patriata Web App</title>
+
+  <!-- Firebase scripts -->
+  <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-auth.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-firestore.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-storage.js"></script>
+
+  <script>
+    // Firebase configuration
+    const firebaseConfig = {
+      apiKey: "AIzaSyADxgrbTC9lawvoglJHLZ8eC0xZ8XKFr_Y",
+      authDomain: "patriatatokenukapp.firebaseapp.com",
+      projectId: "patriatatokenukapp",
+      storageBucket: "patriatatokenukapp.firebaseapp.com",
+      messagingSenderId: "401061835058",
+      appId: "1:401061835058:web:6553784ede5a2d59f3672b",
+      measurementId: "G-5KV2Q8LW78"
+    };
+
+    // Initialize Firebase for web
+    firebase.initializeApp(firebaseConfig);
+  </script>
+
+  <!-- Flutter initialization -->
+  <script src="flutter.js" defer></script>
+</head>
+<body>
+<script>
+  window.addEventListener('load', function(ev) {
+    _flutter.loader.loadEntrypoint({
+      onEntrypointLoaded: function(engineInitializer) {
+        engineInitializer.initializeEngine().then(function(appRunner) {
+          appRunner.runApp();
+        });
+      }
+    });
+  });
+</script>
+</body>
+</html>
